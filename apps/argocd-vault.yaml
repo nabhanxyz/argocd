@@ -11,7 +11,7 @@ spec:
   sources:
   - repoURL: https://helm.releases.hashicorp.com
     chart: vault
-    targetRevision: 0.32.0
+    targetRevision: 0.35.0
     helm:
       valueFiles:
       - $values/apps/vault/values.yaml
